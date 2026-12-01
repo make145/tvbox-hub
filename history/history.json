@@ -196,5 +196,11 @@
     "available": 235,
     "lines_total": 247,
     "avg_total_ms": 585.8
+  },
+  {
+    "date": "12-01 10:04",
+    "available": 224,
+    "lines_total": 243,
+    "avg_total_ms": 746.3
   }
 ]
