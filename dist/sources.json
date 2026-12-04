@@ -56,7 +56,7 @@
       "sites": 167,
       "type3": 130,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.6
+      "l2_pass_rate": 0.8
     },
     {
       "name": "哈基米",
@@ -64,7 +64,7 @@
       "sites": 167,
       "type3": 130,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.6
+      "l2_pass_rate": 0.8
     },
     {
       "name": "qist-电视聚合",
@@ -88,7 +88,7 @@
       "sites": 161,
       "type3": 155,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
+      "l2_pass_rate": 0.833
     },
     {
       "name": "🚀1-心魔在线",
@@ -96,7 +96,7 @@
       "sites": 151,
       "type3": 131,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.6
+      "l2_pass_rate": 0.65
     },
     {
       "name": "心魔接口【apkck.top】",
@@ -104,31 +104,7 @@
       "sites": 151,
       "type3": 131,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.6
-    },
-    {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 146,
-      "type3": 144,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "📺EasyTV ┃ 熵侦精选 [在线]",
-      "url": "https://15318.kstore.space/easytv.jpg",
-      "sites": 128,
-      "type3": 128,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "EasyTV主力",
-      "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
-      "sites": 128,
-      "type3": 128,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
+      "l2_pass_rate": 0.65
     },
     {
       "name": "❤️天天开心",
@@ -153,6 +129,22 @@
       "type3": 113,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.625
+    },
+    {
+      "name": "📺EasyTV ┃ 熵侦精选 [在线]",
+      "url": "https://15318.kstore.space/easytv.jpg",
+      "sites": 124,
+      "type3": 124,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "EasyTV主力",
+      "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
+      "sites": 124,
+      "type3": 124,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
     },
     {
       "name": "潇洒",
@@ -275,6 +267,14 @@
       "l2_pass_rate": null
     },
     {
+      "name": "放牛娃💜线路",
+      "url": "http://tv.999888987.xyz",
+      "sites": 98,
+      "type3": 98,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "chitue-dongli聚合",
       "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "sites": 93,
@@ -331,16 +331,16 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "🚀游魂┃PG线路",
-      "url": "https://www.iyouhun.com/tv/pg",
+      "name": "⚪PG⚪",
+      "url": "https://www.252035.xyz/p/jsm.json",
       "sites": 74,
       "type3": 68,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.167
     },
     {
-      "name": "⚪PG⚪",
-      "url": "https://www.252035.xyz/p/jsm.json",
+      "name": "🚀游魂┃PG线路",
+      "url": "https://www.iyouhun.com/tv/pg",
       "sites": 74,
       "type3": 68,
       "jar_kb": 64.0,
@@ -352,15 +352,15 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.875
+      "l2_pass_rate": 0.938
     },
     {
-      "name": "❤️小马📚在线",
+      "name": "小马💜线路",
       "url": "http://szyyds.cn/tv/x.json",
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.875
+      "l2_pass_rate": 0.938
     },
     {
       "name": "🚀7-香雅情",
