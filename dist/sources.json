@@ -31,7 +31,7 @@
       "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "sites": 298,
       "type3": 298,
-      "jar_kb": 63.1,
+      "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
@@ -45,8 +45,8 @@
     {
       "name": "niubihu1-1号单仓",
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
-      "sites": 195,
-      "type3": 173,
+      "sites": 196,
+      "type3": 174,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
@@ -105,6 +105,14 @@
       "type3": 131,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
+    },
+    {
+      "name": "🐯小虎斑线路",
+      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
+      "sites": 146,
+      "type3": 144,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
     },
     {
       "name": "❤️天天开心",
@@ -240,7 +248,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.65
+      "l2_pass_rate": 0.7
     },
     {
       "name": "🚀5-Clun在线",
@@ -248,7 +256,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.65
+      "l2_pass_rate": 0.7
     },
     {
       "name": "🚀无邪┃王二小线路",
@@ -299,14 +307,6 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "🚀游魂┃东篱",
-      "url": "https://www.iyouhun.com/tv/dongli",
-      "sites": 93,
-      "type3": 89,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
       "name": "🚀东篱线路 [在线]",
       "url": "https://chigua.eu.org",
       "sites": 93,
@@ -331,16 +331,16 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "⚪PG⚪",
-      "url": "https://www.252035.xyz/p/jsm.json",
+      "name": "🚀游魂┃PG线路",
+      "url": "https://www.iyouhun.com/tv/pg",
       "sites": 74,
       "type3": 68,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.167
     },
     {
-      "name": "🚀游魂┃PG线路",
-      "url": "https://www.iyouhun.com/tv/pg",
+      "name": "⚪PG⚪",
+      "url": "https://www.252035.xyz/p/jsm.json",
       "sites": 74,
       "type3": 68,
       "jar_kb": 64.0,
