@@ -69,16 +69,16 @@
     {
       "name": "qist-电视聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 165,
-      "type3": 150,
+      "sites": 164,
+      "type3": 149,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.667
     },
     {
       "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 164,
-      "type3": 149,
+      "sites": 163,
+      "type3": 148,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.667
     },
@@ -155,26 +155,26 @@
       "l2_pass_rate": null
     },
     {
-      "name": "潇洒",
-      "url": "https://9877.kstore.space/sun.json",
-      "sites": 116,
-      "type3": 116,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "🚀游魂┃潇洒线路",
       "url": "https://www.iyouhun.com/tv/xs",
-      "sites": 116,
-      "type3": 116,
+      "sites": 115,
+      "type3": 115,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-      "sites": 116,
-      "type3": 116,
+      "sites": 115,
+      "type3": 115,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json",
+      "sites": 114,
+      "type3": 114,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -248,7 +248,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
+      "l2_pass_rate": 0.65
     },
     {
       "name": "🚀5-Clun在线",
@@ -256,7 +256,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
+      "l2_pass_rate": 0.65
     },
     {
       "name": "🚀无邪┃王二小线路",
@@ -269,14 +269,6 @@
     {
       "name": "🚀无邪┃王二小备用",
       "url": "https://9280.kstore.vip/newwex.json",
-      "sites": 98,
-      "type3": 98,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "放牛娃💜线路",
-      "url": "http://tv.999888987.xyz",
       "sites": 98,
       "type3": 98,
       "jar_kb": 64.0,
@@ -301,6 +293,14 @@
     {
       "name": "东篱接口【apkck.top】",
       "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "sites": 93,
+      "type3": 89,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 1.0
+    },
+    {
+      "name": "🚀游魂┃东篱",
+      "url": "https://www.iyouhun.com/tv/dongli",
       "sites": 93,
       "type3": 89,
       "jar_kb": 64.0,
