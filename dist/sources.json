@@ -107,14 +107,6 @@
       "l2_pass_rate": 0.65
     },
     {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 147,
-      "type3": 145,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "❤️天天开心",
       "url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
       "sites": 126,
@@ -245,26 +237,18 @@
     {
       "name": "cluntop-box聚合",
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-      "sites": 100,
-      "type3": 72,
+      "sites": 99,
+      "type3": 71,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
     },
     {
       "name": "🚀5-Clun在线",
       "url": "https://clun.top/box.json",
-      "sites": 100,
-      "type3": 72,
+      "sites": 99,
+      "type3": 71,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
-    },
-    {
-      "name": "kstore8815-wmz接口",
-      "url": "https://8815.kstore.vip/tvbox/wmz",
-      "sites": 98,
-      "type3": 98,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
     },
     {
       "name": "叙白王二小支持弹幕",
@@ -317,6 +301,14 @@
     {
       "name": "东篱接口【apkck.top】",
       "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "sites": 93,
+      "type3": 89,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 1.0
+    },
+    {
+      "name": "🚀游魂┃东篱",
+      "url": "https://www.iyouhun.com/tv/dongli",
       "sites": 93,
       "type3": 89,
       "jar_kb": 64.0,
@@ -395,12 +387,20 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "252035-FongMi接口",
-      "url": "https://www.252035.xyz/z/FongMi.json",
-      "sites": 43,
-      "type3": 39,
+      "name": "dxawi",
+      "url": "https://dxawi.github.io/0/0.json",
+      "sites": 48,
+      "type3": 45,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.75
+      "l2_pass_rate": 0.667
+    },
+    {
+      "name": "🚀游魂┃牛播一",
+      "url": "https://www.iyouhun.com/tv/nb",
+      "sites": 48,
+      "type3": 45,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.667
     },
     {
       "name": "🚀游魂┃真心线路",
