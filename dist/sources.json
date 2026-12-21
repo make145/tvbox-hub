@@ -99,16 +99,16 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "name": "其他接口【apck.top】",
+      "url": "https://qist.wyfc.qzz.io/jsm.json",
       "sites": 153,
       "type3": 136,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
-      "name": "其他接口【apck.top】",
-      "url": "https://qist.wyfc.qzz.io/jsm.json",
+      "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "sites": 153,
       "type3": 136,
       "jar_kb": 64.0,
@@ -139,10 +139,10 @@
       "l2_pass_rate": 0.65
     },
     {
-      "name": "小虎斑",
+      "name": "🐯小虎斑线路",
       "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 150,
-      "type3": 148,
+      "sites": 151,
+      "type3": 149,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -195,20 +195,12 @@
       "l2_pass_rate": null
     },
     {
-      "name": "cluntop-box聚合",
-      "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-      "sites": 111,
-      "type3": 70,
+      "name": "EasyTV主力",
+      "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
+      "sites": 123,
+      "type3": 123,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
-    },
-    {
-      "name": "🚀5-Clun在线",
-      "url": "https://clun.top/box.json",
-      "sites": 111,
-      "type3": 70,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
+      "l2_pass_rate": null
     },
     {
       "name": "潇洒",
@@ -243,6 +235,22 @@
       "l2_pass_rate": null
     },
     {
+      "name": "cluntop-box聚合",
+      "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+      "sites": 110,
+      "type3": 69,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.7
+    },
+    {
+      "name": "🚀5-Clun在线",
+      "url": "https://clun.top/box.json",
+      "sites": 110,
+      "type3": 69,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.7
+    },
+    {
       "name": "kimwang1978-PG单仓",
       "url": "https://raw.githubusercontent.com/kimwang1978/tvbox/main/PG/api.json",
       "sites": 106,
@@ -261,14 +269,6 @@
     {
       "name": "🚀无邪┃摸鱼备用",
       "url": "http://fish.y456y.com",
-      "sites": 101,
-      "type3": 101,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "y456y摸鱼镜像",
-      "url": "http://www.y456y.com",
       "sites": 101,
       "type3": 101,
       "jar_kb": 64.0,
