@@ -75,14 +75,6 @@
       "l2_pass_rate": 0.85
     },
     {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 162,
-      "type3": 160,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "youhunwl-潇洒",
       "url": "https://raw.githubusercontent.com/youhunwl/TVBox/master/%E6%BD%87%E6%B4%92.txt",
       "sites": 161,
@@ -104,7 +96,7 @@
       "sites": 153,
       "type3": 136,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.941
+      "l2_pass_rate": 1.0
     },
     {
       "name": "🚀1-心魔在线",
@@ -149,16 +141,16 @@
     {
       "name": "📺EasyTV ┃ 熵侦精选 [在线]",
       "url": "https://15318.kstore.space/easytv.jpg",
-      "sites": 123,
-      "type3": 123,
+      "sites": 124,
+      "type3": 124,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "EasyTV主力",
       "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
-      "sites": 123,
-      "type3": 123,
+      "sites": 124,
+      "type3": 124,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -211,8 +203,48 @@
       "l2_pass_rate": 0.091
     },
     {
+      "name": "🚀无邪┃摸鱼线路",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.cc",
+      "sites": 100,
+      "type3": 100,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀无邪┃摸鱼备用",
+      "url": "http://fish.y456y.com",
+      "sites": 100,
+      "type3": 100,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "y456y摸鱼镜像",
+      "url": "http://www.y456y.com",
+      "sites": 100,
+      "type3": 100,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "摸鱼儿top镜像",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 100,
+      "type3": 100,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "🚀游魂┃摸鱼线路",
       "url": "https://www.iyouhun.com/tv/my",
+      "sites": 100,
+      "type3": 100,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🐟摸鱼接口 ┃ 4K极速 [在线]",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
       "sites": 100,
       "type3": 100,
       "jar_kb": 64.0,
@@ -261,38 +293,6 @@
     {
       "name": "王二小放牛娃new镜像",
       "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀游魂┃王二小线路",
-      "url": "https://www.iyouhun.com/tv/wex",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀王二小线 ┃ 综合推荐 [在线]",
-      "url": "http://new.xn--4kq62z5rby2qupq9ub.top/",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "王二小备",
-      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🐂王二小🐮",
-      "url": "https://9280.kstore.vip/aiwex.json",
       "sites": 99,
       "type3": 99,
       "jar_kb": 64.0,
@@ -384,7 +384,7 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.938
+      "l2_pass_rate": 1.0
     },
     {
       "name": "🚀7-香雅情",
