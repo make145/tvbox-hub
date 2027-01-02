@@ -1,11 +1,5 @@
 [
   {
-    "date": "11-03 03:02",
-    "available": 228,
-    "lines_total": 246,
-    "avg_total_ms": 576.2
-  },
-  {
     "date": "11-04 01:35",
     "available": 223,
     "lines_total": 246,
@@ -358,5 +352,11 @@
     "available": 237,
     "lines_total": 253,
     "avg_total_ms": 484.0
+  },
+  {
+    "date": "01-02 02:08",
+    "available": 232,
+    "lines_total": 250,
+    "avg_total_ms": 496.1
   }
 ]
